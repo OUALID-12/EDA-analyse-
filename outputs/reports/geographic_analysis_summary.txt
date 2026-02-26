@@ -1,0 +1,10 @@
+================================================================================
+GEOGRAPHIC ANALYSIS SUMMARY - PortNet Container Dwell Time
+================================================================================
+
+Generated: 2026-02-14 15:35:14.036443
+
+3. RECOMMENDATIONS
+   • Implement risk-based customs profiling for high-risk countries
+   • Prioritize pre-clearance for low-risk origins
+   • Investigate high-delay ports for systemic issues

@@ -1,0 +1,8 @@
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 581602 entries, 0 to 581601
+Data columns (total 1 columns):
+ #   Column                                                                                                                                                                         Non-Null Count  Dtype         
+---  ------                                                                                                                                                                         --------------  -----         
+ 0   ;ID_LOT;ID_BL;ID_MARCHANDISE;ID_PORT_CHARGEMENT;ID_PAYS_CHARGEMENT;ID_IMPORTATEUR;LMD_LMS;ID_TERMINAL;DATE_VALIDATION_BAD;DELAI_POINTAGE_BAD;DATE_POINTAGE;DELAI_SEJOUR;ANNEE  0 non-null      datetime64[ns]
+dtypes: datetime64[ns](1)
+memory usage: 4.4 MB

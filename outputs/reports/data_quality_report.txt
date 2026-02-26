@@ -1,0 +1,24 @@
+================================================================================
+DATA QUALITY REPORT - PortNet Container Dwell Time Analysis
+================================================================================
+
+Generated: 2026-02-14 15:29:01.409575
+
+1. DATASET OVERVIEW
+   - Total records: 581,602
+   - Total features: 1
+   - Memory usage: 4.44 MB
+
+2. MISSING VALUES
+   ✓ No missing values
+
+3. DUPLICATES
+   - Duplicate records: 0
+
+4. DATA TYPES
+   - ;ID_LOT;ID_BL;ID_MARCHANDISE;ID_PORT_CHARGEMENT;ID_PAYS_CHARGEMENT;ID_IMPORTATEUR;LMD_LMS;ID_TERMINAL;DATE_VALIDATION_BAD;DELAI_POINTAGE_BAD;DATE_POINTAGE;DELAI_SEJOUR;ANNEE: datetime64[ns]
+
+5. DATE VALIDATION
+   - ;ID_LOT;ID_BL;ID_MARCHANDISE;ID_PORT_CHARGEMENT;ID_PAYS_CHARGEMENT;ID_IMPORTATEUR;LMD_LMS;ID_TERMINAL;DATE_VALIDATION_BAD;DELAI_POINTAGE_BAD;DATE_POINTAGE;DELAI_SEJOUR;ANNEE: 581602 invalid dates
+
+6. RECOMMENDATIONS

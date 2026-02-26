@@ -1,0 +1,10 @@
+================================================================================
+MULTIVARIATE ANALYSIS SUMMARY - PortNet Container Dwell Time
+================================================================================
+
+Generated: 2026-02-14 15:36:05.155079
+
+1. KEY FINDINGS
+   - Correlation analysis revealed relationships between variables
+   - Terminal and merchandise type interact to affect dwell time
+   - Country of origin and terminal also show interaction effects
